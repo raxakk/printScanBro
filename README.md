@@ -1,5 +1,7 @@
 # printScanBro
 
+[![CI](https://github.com/raxakk/printScanBro/actions/workflows/ci.yml/badge.svg)](https://github.com/raxakk/printScanBro/actions/workflows/ci.yml)
+
 An independent, open-source driver for the Brother DCP-7030 on current macOS,
 native on Apple Silicon. Not made, supported or endorsed by Brother. "Brother"
 is a trademark of its owner and is only used to name the supported device.

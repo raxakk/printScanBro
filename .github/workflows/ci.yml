@@ -1,0 +1,30 @@
+# Builds everything and runs all tests (make check) on macOS. The tests need no
+# printer or scanner.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tool versions
+        run: |
+          sw_vers
+          swift --version
+          python3 --version
+      - name: Build and test
+        run: make check
