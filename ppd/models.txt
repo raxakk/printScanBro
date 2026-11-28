@@ -1,0 +1,15 @@
+# USB model names the driver is offered for, one per line.
+# Only DCP-7030 has been tested on a device.
+DCP-7030
+DCP-7040
+DCP-7045N
+HL-2140 series
+HL-2150N series
+HL-2170W series
+MFC-7320
+MFC-7340
+MFC-7345N
+MFC-7440N
+MFC-7450
+MFC-7840N
+MFC-7840W
